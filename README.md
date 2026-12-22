@@ -15,6 +15,8 @@
 -**Backend**
 -**Contabilidad**
 
-**Inversión**
-*Inversor particular en bolsa. No trabajo para ninguna entidad
-Inversiones basadas en la valoración y poyecciones de la empresa*
+**Inversión**:
+
+*Inversor particular en bolsa. No trabajo para ninguna entidad*.
+
+*Inversiones basadas en la valoración y poyecciones de la empresa*
