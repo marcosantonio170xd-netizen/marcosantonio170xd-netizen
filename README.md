@@ -1,5 +1,6 @@
 ## Hi there 👋
-###Analista de datos enfocado en datos financieros y Backend###
+Analista de datos enfocado en datos financieros y Backen
+
 Cancún, MX | En formación como analista de datos con enfoque backend
 
 ###Habilidades
