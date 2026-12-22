@@ -1,5 +1,5 @@
 ## Marcos Antonio
-### Analista de datos enfocado en datos financieros | Backen
+### Inversor y analista de datos enfocado en datos financieros | Backen
 
 📍Cancún, MX 
 
