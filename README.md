@@ -6,6 +6,7 @@
 | ** Backend ** | *APIs y modelos para automatizar el flujo de trabajo*
 
 **Habilidades**:
+
 -**Python**
 -**SQL** 
 -**Backend**
