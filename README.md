@@ -3,14 +3,15 @@
 
 📍Cancún, MX 
 
-*Analista financiero con herramientas de análisis de datos y machine learning*
+**Analista financiero** : *herramientas de análisis de datos y machine learning con modelos de regresión y predicción enfocados a datos*
 
- ** Backend **: *APIs y modelos para automatizar el flujo de trabajo*
+ **Backend**: *APIs y modelos para automatizar el flujo de trabajo*
 
 **Habilidades**:
 
 -**Python**
 -**SQL** 
+-**Machine learning**
 -**Backend**
 -**Contabilidad**
 
