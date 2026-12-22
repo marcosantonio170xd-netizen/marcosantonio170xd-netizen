@@ -10,13 +10,17 @@
 **Habilidades**:
 
 -**Python**
+
 -**SQL** 
+
 -**Machine learning**
+
 -**Backend**
+
 -**Contabilidad**
 
 **Inversión**:
 
 *Inversor particular en bolsa. No trabajo para ninguna entidad*.
 
-*Inversiones basadas en la valoración y poyecciones de la empresa*
+*Inversiones basadas en la valoración y proyecciones de la empresa*
