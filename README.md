@@ -9,15 +9,15 @@
 
 **Habilidades**:
 
--**Python**
+-*Python*
 
--**SQL** 
+-*SQL*
 
--**Machine learning**
+-*Machine learning*
 
--**Backend**
+-*Backend*
 
--**Contabilidad**
+-*Contabilidad*
 
 **Inversión**:
 
